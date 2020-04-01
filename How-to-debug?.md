@@ -1,7 +1,7 @@
 ## Check port is opened
 ```
 telnet <"your_url"> 22   // ssh
-telnet <"your_url"> 8080 // Tomcat
+telnet <"your_url"> 8080 // Jetty
 telnet <"your_url"> 3306 // MySQL
 ```
 
@@ -22,7 +22,7 @@ cd /opt/jetty/my_base; /opt/jdk/bin/java -jar /opt/jetty/start.jar &
 ```
 jobs
 kill %ID
-sudo service jetty start
+service jetty start
 ```
 
 ## If you accidentally hang your VM, reboot your VM.
