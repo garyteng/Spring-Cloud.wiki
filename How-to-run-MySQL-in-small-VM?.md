@@ -10,12 +10,10 @@ I use htop and figure out that VM is out of memory.
 mysqld --help -verbose | grep my.cnf
 ```
 
-### Step2: Add following line to config file (my.cnf)
+### Step2: Add following lines to config file (my.cnf)
 ```
 [mysqld]
 performance_schema = OFF
-key_buffer_size = 5M
-innodb_buffer_pool_size = 60M
 ```
 
 ### Step3: Restart the MySQL Server
